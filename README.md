@@ -1,6 +1,6 @@
 # Centro de Conhecimento SAP Joule
 
-**Classificação:** material interno de referência · **Branch principal:** `main`
+**Classificação:** material interno de referência · **Visibilidade recomendada:** privada · **Branch principal:** `main`
 
 ## Visão geral
 
@@ -12,7 +12,7 @@ Base de conhecimento navegável para consulta de capacidades, prompts, exemplos 
 - Filtros por área e categoria.
 - Cartões de consulta e abertura de detalhes.
 - Conteúdo organizado por objetivo, descrição, dados de entrada, exemplo prático e resultado esperado.
-- Materiais documentais complementares e base textual de apoio.
+- Materiais documentais complementares.
 
 ## Tecnologias e arquitetura
 
@@ -34,14 +34,14 @@ O catálogo é mantido no código-fonte. Ao revisar uma capacidade, preserve os 
 
 ## Dados, segurança e propriedade intelectual
 
-O repositório é privado. Não inclua credenciais SAP, tokens, dados de clientes/fornecedores ou informações pessoais nos exemplos. Os materiais PDF e a base textual são documentação de referência; respeite as condições de uso e distribuição das fontes originais. O conteúdo orienta consulta e elaboração de prompts, mas não executa transações nem altera dados no SAP. Confirme capacidades e pré-requisitos na versão e no escopo efetivos do ambiente.
+Este material é interno e o repositório deve permanecer privado. Não inclua credenciais SAP, tokens, dados de clientes/fornecedores ou informações pessoais nos exemplos. Respeite as condições de uso e distribuição das fontes originais. O conteúdo orienta consulta e elaboração de prompts, mas não executa transações nem altera dados no SAP. Confirme capacidades e pré-requisitos na versão e no escopo efetivos do ambiente.
 
 ## Testes e documentação
 
-Consulte `PROJECT_CONTEXT.md`, `CHANGELOG.md` e `docs/ASSETS_EXTERNOS.md`, quando aplicável.
+Consulte `PROJECT_CONTEXT.md`, `CHANGELOG.md` e `docs/ASSETS_EXTERNOS.md`.
 
 ## Estrutura principal
 
 - `index.html`: aplicação estática e catálogo pesquisável.
-- `joule_caps.txt`: base textual de apoio.
-- PDFs de referência: documentação complementar do projeto.
+- PDFs de referência versionados: Ativação Joule, Guia Mestre, Playbook por Área e Resumo do Projeto.
+- `joule_caps.txt` e `Joule Assistente.pdf`: materiais de referência mantidos na pasta corporativa controlada, fora do Git.

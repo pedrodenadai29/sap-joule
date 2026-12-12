@@ -1,6 +1,6 @@
 # Centro de Conhecimento SAP Joule
 
-**Classificação:** material interno de referência · **Visibilidade recomendada:** privada · **Branch principal:** `main`
+**Classificação:** material interno de referência · **Visibilidade:** pública · **Branch principal:** `main`
 
 ## Visão geral
 
@@ -34,7 +34,7 @@ O catálogo é mantido no código-fonte. Ao revisar uma capacidade, preserve os 
 
 ## Dados, segurança e propriedade intelectual
 
-Este material é interno e o repositório deve permanecer privado. Não inclua credenciais SAP, tokens, dados de clientes/fornecedores ou informações pessoais nos exemplos. Respeite as condições de uso e distribuição das fontes originais. O conteúdo orienta consulta e elaboração de prompts, mas não executa transações nem altera dados no SAP. Confirme capacidades e pré-requisitos na versão e no escopo efetivos do ambiente.
+O repositório é público. Inclua somente materiais próprios ou documentos cuja licença permita redistribuição pública; documentos corporativos restritos e credenciais devem permanecer fora do Git. Não inclua credenciais SAP, tokens, dados de clientes/fornecedores ou informações pessoais nos exemplos. Respeite as condições de uso e distribuição das fontes originais. O conteúdo orienta consulta e elaboração de prompts, mas não executa transações nem altera dados no SAP. Confirme capacidades e pré-requisitos na versão e no escopo efetivos do ambiente.
 
 ## Testes e documentação
 

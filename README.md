@@ -1,49 +1,44 @@
-# Centro de Conhecimento SAP Joule
+# SAP Joule Knowledge Center
 
-**Demonstração:** Catálogo de referência local; não executa o assistente SAP Joule.
+[Português (Brasil)](README.pt-BR.md) · [Automated checks](https://github.com/pedrodenadai29/sap-joule/actions) · [Visual portfolio](https://github.com/pedrodenadai29/pedrodenadai29/blob/main/docs/portfolio-previews.md)
 
-**Validações:** [GitHub Actions](https://github.com/pedrodenadai29/sap-joule/actions)
+## Overview
 
-## Visão geral
+Independent, searchable reference catalog for SAP Joule capabilities, prompts and examples in the context of SAP S/4HANA Cloud Private Edition. It does not execute Joule or connect to SAP.
 
-Base de conhecimento navegável para consulta de capacidades, prompts, exemplos de uso e orientações do SAP Joule no contexto do SAP S/4HANA Cloud Private Edition.
+## Features
 
-## Funcionalidades
+- Text search by capability, prompt and area.
+- Area/category filters, reference cards and detailed entries.
+- Content structured by purpose, input data, example, expected result and limitations.
+- Complementary reference materials.
 
-- Pesquisa textual de capacidades, prompts e áreas.
-- Filtros por área e categoria.
-- Cartões de consulta e abertura de detalhes.
-- Conteúdo organizado por objetivo, descrição, dados de entrada, exemplo prático e resultado esperado.
-- Materiais documentais complementares.
+## Visual demonstration
 
-## Tecnologias e arquitetura
+![SAP Joule reference catalog — local demonstration](https://raw.githubusercontent.com/pedrodenadai29/pedrodenadai29/f6f7206f326c75eed7453d5fefc416accbfad204/docs/previews/sap-joule.jpg)
 
-Aplicação estática em HTML, CSS e JavaScript, com catálogo incorporado no `index.html`. Não há backend, banco de dados, autenticação ou integração executável com uma instância SAP nesta versão.
+Reviewed local reference interface, not a connected SAP session.
 
-## Requisitos e execução
+## Technology stack
 
-O aplicativo estático não exige dependências Python ou Node.js. Para servi-lo localmente com o comando abaixo, instale Python 3 e execute na pasta do repositório:
+Static HTML, CSS and JavaScript with an embedded catalog.
+
+## Installation and usage
+
+No Python or Node.js application dependencies are required. To serve the static files locally with Python 3:
 
 ```bash
 python -m http.server 8000
 ```
 
-Acesse `http://localhost:8000`. Um servidor HTTP local é recomendado para comportamento consistente do navegador.
+Open `http://localhost:8000`. Catalog maintenance takes place in `index.html`.
 
-## Configuração
+## Data, security and limitations
 
-O catálogo é mantido no código-fonte. Ao revisar uma capacidade, preserve os campos de área, objetivo, descrição, dados de entrada, exemplo e limitações.
+This is not an executable SAP integration and cannot modify SAP data or run transactions. Confirm capabilities against the effective SAP version and authorized scope. Include only content owned by the author or licensed for public redistribution; keep restricted documents, customer/supplier data and credentials outside Git. Availability of a document in the repository is not proof of redistribution rights.
 
-## Dados, segurança e propriedade intelectual
+## Project documentation
 
-O repositório é público. Inclua somente materiais próprios ou documentos cuja licença permita redistribuição pública; documentos corporativos restritos e credenciais devem permanecer fora do Git. Não inclua credenciais SAP, tokens, dados de clientes/fornecedores ou informações pessoais nos exemplos. Respeite as condições de uso e distribuição das fontes originais. O conteúdo orienta consulta e elaboração de prompts, mas não executa transações nem altera dados no SAP. Confirme capacidades e pré-requisitos na versão e no escopo efetivos do ambiente.
+[Project context](PROJECT_CONTEXT.md) · [Changelog](CHANGELOG.md) · [External assets](docs/ASSETS_EXTERNOS.md) · [Security](SECURITY.md)
 
-## Testes e documentação
-
-Consulte `PROJECT_CONTEXT.md`, `CHANGELOG.md` e `docs/ASSETS_EXTERNOS.md`.
-
-## Estrutura principal
-
-- `index.html`: aplicação estática e catálogo pesquisável.
-- PDFs de referência versionados: Ativação Joule, Guia Mestre, Playbook por Área e Resumo do Projeto.
-- `joule_caps.txt` e `Joule Assistente.pdf`: materiais de referência mantidos na pasta corporativa controlada, fora do Git.
+The original Portuguese documentation is preserved in [README.pt-BR.md](README.pt-BR.md), including additional configuration details and limitations.

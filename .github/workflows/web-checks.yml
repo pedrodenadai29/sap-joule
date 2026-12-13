@@ -117,11 +117,16 @@ jobs:
           const end = tail.search(/^\s*\];\s*$/m);
           assert.ok(end > 0, 'Fim do catálogo ausente');
           const closing = tail.indexOf('];',end);
-          const rows = vm.runInNewContext(tail.slice(0,closing+2)+'\nbaseDeConhecimentoJoule;', Object.create(null),{timeout:2000});
+          const filterStart = html.indexOf('const FILTER_DEFS = [');
+          const filterEnd = html.indexOf('let actF',filterStart);
+          assert.ok(filterStart>0 && filterEnd>filterStart,'Filtros ausentes');
+          const data = vm.runInNewContext(tail.slice(0,closing+2)+'\n'+html.slice(filterStart,filterEnd)+'\n({rows:baseDeConhecimentoJoule,filters:FILTER_DEFS});', Object.create(null),{timeout:2000});
+          const rows = data.rows;
+          const available = key => new Set(data.filters.find(f=>f.key===key).options);
           assert.ok(Array.isArray(rows) && rows.length > 0);
           const ids = new Set();
-          const services = new Set(['Transacional','Navegacional','Informacional']);
-          const categories = new Set(['Consulta','Análise','Automação','Criação','Modificação','Diagnóstico']);
+          const services = available('servico');
+          const categories = available('categoria');
           for(const row of rows) {
             assert.ok(Number.isSafeInteger(row.id) && row.id>0, 'Identificador inválido');
             assert.ok(!ids.has(row.id), 'Identificador duplicado: '+row.id);

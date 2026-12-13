@@ -2,7 +2,7 @@
 
 **Demonstração:** Catálogo de referência local; não executa o assistente SAP Joule.
 
-**Validações:** [GitHub Actions](https://github.com/pedrodenadai29/sap-joule/actions)
+**Validações:** [GitHub Actions](https://github.com/pedrodenadai29/sap-joule-knowledge-center/actions)
 
 ## Visão geral
 

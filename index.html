@@ -5554,7 +5554,7 @@ const AREA_ICONS = {
 const FILTER_DEFS = [
   {key:"area",label:"Área de Negócio",options:[...new Set(baseDeConhecimentoJoule.map(c=>c.area))].sort()},
   {key:"servico",label:"Tipo de Capacidade",options:[...new Set(["Transacional","Navegacional","Informacional",...baseDeConhecimentoJoule.map(c=>c.servico)])]},
-  {key:"categoria",label:"Tipo de Ação",options:["Consulta","Análise","Automação","Criação","Modificação","Diagnóstico"]}
+  {key:"categoria",label:"Tipo de Ação",options:[...new Set(["Consulta","Análise","Automação","Criação","Modificação","Diagnóstico",...baseDeConhecimentoJoule.map(c=>c.categoria)])]}
 ];
 
 let actF = {area:[],servico:[],categoria:[]};

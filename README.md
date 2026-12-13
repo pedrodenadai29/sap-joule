@@ -1,6 +1,8 @@
 # Centro de Conhecimento SAP Joule
 
-**Classificação:** material interno de referência
+**Demonstração:** Catálogo de referência local; não executa o assistente SAP Joule.
+
+**Validações:** [GitHub Actions](https://github.com/pedrodenadai29/sap-joule/actions)
 
 ## Visão geral
 

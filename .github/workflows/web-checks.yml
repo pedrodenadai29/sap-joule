@@ -114,7 +114,7 @@ jobs:
           const start = html.indexOf('const baseDeConhecimentoJoule = [');
           assert.ok(start >= 0, 'Catálogo ausente');
           const tail = html.slice(start);
-          const end = tail.search(/^\s*\];\s*$/m);
+          const end = tail.search(/^\s*\];\s*\/\/ fim baseDeConhecimentoJoule\s*$/m);
           assert.ok(end > 0, 'Fim do catálogo ausente');
           const closing = tail.indexOf('];',end);
           const filterStart = html.indexOf('const FILTER_DEFS = [');

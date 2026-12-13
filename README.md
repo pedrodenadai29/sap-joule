@@ -1,6 +1,6 @@
 # Centro de Conhecimento SAP Joule
 
-**Classificação:** material interno de referência · **Visibilidade:** pública · **Branch principal:** `main`
+**Classificação:** material interno de referência
 
 ## Visão geral
 
@@ -20,7 +20,7 @@ Aplicação estática em HTML, CSS e JavaScript, com catálogo incorporado no `i
 
 ## Requisitos e execução
 
-Não requer instalação de dependências Python ou Node.js. Na pasta do repositório, execute:
+O aplicativo estático não exige dependências Python ou Node.js. Para servi-lo localmente com o comando abaixo, instale Python 3 e execute na pasta do repositório:
 
 ```bash
 python -m http.server 8000
